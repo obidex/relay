@@ -11,7 +11,7 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 
 | File | Updated (UTC) | What it is |
 |---|---|---|
-| `ALERT-sql-live-disabled.md` | 2026-10-14T03:16:24Z | ALERT — the sql-live job hit its failure cap and turned itself off |
+| `ALERT-sql-live-disabled.md` | 2026-11-29T03:19:11Z | ALERT — the sql-live job hit its failure cap and turned itself off |
 | `HEALTH-agents.md` | 2026-11-28T05:27:52Z | agents health — 6 repositories, 0 with a number GitHub would not give |
 | `HEALTH-daily.md` | 2026-11-28T05:00:05Z | daily health — NEEDS ATTENTION (1 item(s)) |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
@@ -20,7 +20,7 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 | `README.md` | 2026-08-31T21:04:58Z | jahjah-internal — machine reports |
 | `SCAN-gitleaks.md` | 2026-11-23T04:00:19Z | weekly gitleaks scan — ZERO secrets found in either repo history |
 | `SCAN-trivy.md` | 2026-11-23T03:00:20Z | weekly trivy scan — 0 critical, 20 high, 32 medium, 6 low |
-| `SQL-live.md` | 2026-11-29T03:19:11Z | nightly SQL suites vs LIVE — FAIL 2/134 |
+| `SQL-live.md` | 2026-11-29T03:19:13Z | nightly SQL suites vs LIVE — FAIL 2/134 |
 
 ## Dated reports (newest first — pruned to the newest 10 by `jahjah-retention`)
 

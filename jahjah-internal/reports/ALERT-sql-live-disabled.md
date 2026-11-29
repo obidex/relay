@@ -2,7 +2,7 @@
 
 <!-- index: ALERT — the sql-live job hit its failure cap and turned itself off -->
 
-**When (UTC):** 2026-10-14T03:15:07Z
+**When (UTC):** 2026-11-29T03:19:11Z
 **Box:** `germany-vpn`
 **Unit:** `jahjah-sql-live.timer` — `systemctl disable --now` has been run on it. **It will not come back on
 its own, and it will not come back after a reboot.**
@@ -11,7 +11,7 @@ its own, and it will not come back after a reboot.**
 
 The job failed **3 times in a row** (cap is 3).
 
-Last failure: 1 of 88 suite(s) did not pass against live: po_schedule_one_transaction_tests
+Last failure: 2 of 134 suite(s) did not pass against live: permission_system_tests (line 694, P0001) seller_book_price_read_tests (line 87, P0001)
 
 ## What is no longer happening
 
