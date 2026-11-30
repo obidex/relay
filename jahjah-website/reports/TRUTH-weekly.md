@@ -5,7 +5,7 @@
 > **World-readable file. Commit subjects appear here — website strategist: confirm this is
 > acceptable or request hashes-only.**
 
-**Generated (UTC):** 2026-11-23T05:30:06Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
+**Generated (UTC):** 2026-11-30T05:30:04Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
 
 An outside reading of `obidex/jahjah-website`, taken without touching it. This job never
 pushes to that repo, never edits its files, never touches Vercel or Sanity, and never applies
@@ -20,30 +20,30 @@ The commit this run built: a fresh clone of `origin/master`, made this run and d
 
 | | |
 |---|---|
-| Commit | `48ac38e` — ci: checks scaled to the change, nightly full run, door test in parts (card #862) (#866) |
-| Committed | 2026-11-22T08:58:06-08:00 |
+| Commit | `236aa0f` — chore(harness): update kit 0.65.0 to 0.69.1 (#963) |
+| Committed | 2026-11-28T00:55:47+00:00 |
 | Branch | `master` |
 
 ### Last 10 commits
 
 | Hash | Subject |
 |---|---|
-| `48ac38e` | ci: checks scaled to the change, nightly full run, door test in parts (card #862) (#866) |
-| `4ea1c3a` | fix(cart): cap price quotes per calling address (card #859) (#871) |
-| `6b8d8ed` | fix(auth): the password change counts toward the sign-in hold (card #858) (#870) |
-| `364a844` | fix(cart): quick checkout sends a one-time key (card #857) (#867) |
-| `4a1a3ef` | feat(headers): script-src policy with inline-script hashes (card #812) (#864) |
-| `85d76dd` | fix(auth): a declined dealer applicant is told so at sign-in (card #856) (#865) |
-| `93c115a` | fix(catalogue): listing cards merge every colour's offer (card #809) (#863) |
-| `3694b9a` | chore(canon): clear audit C17 and HI02 (card #854) (#855) |
-| `e00ffb8` | chore(harness): update kit 0.48.1 to 0.53.1 (#833) |
-| `aca1423` | feat(auth): a signed-in customer can ask to be a dealer (card #797) (#853) |
+| `236aa0f` | chore(harness): update kit 0.65.0 to 0.69.1 (#963) |
+| `25e8ad5` | test(checks): guards test what they claim (card #957, W402) (#969) |
+| `cdba90d` | fix(admin): session and Admin Mode gaps from the permissions pass (#965) |
+| `e39eedb` | fix(harness): allow list stops getting around its own denies (W399) (#966) |
+| `e7d32f8` | ci: Tier-3 guard sees session pages, kit line scoped, wider owner-CLI scan (#960) |
+| `f99b6c6` | fix(workflows): Sanity export on the db runner, no DB password on db push (#959) |
+| `21adb65` | feat(harness): threads end at the merge or auto-merge; merge-keeper (#952) |
+| `2dd0290` | test(ci): load-proof timing checks, one ::error line per failed check (#948) |
+| `ef7ef78` | chore(harness): update kit 0.62.1 to 0.65.0 (#942) |
+| `fa3bdde` | test(db): W393 probes check one rule; its policies and functions have mutations (#947) |
 
 -----
 
 ## 2. Clean build on Linux
 
-`npm ci && npm run build` in a **fresh clone** of `origin/master` at `48ac38e`, made this run and deleted next run.
+`npm ci && npm run build` in a **fresh clone** of `origin/master` at `236aa0f`, made this run and deleted next run.
 The website is developed on Windows, so this is the check that a case-sensitive filesystem
 still resolves every import.
 
@@ -52,12 +52,12 @@ still resolves every import.
 | Result | **clean** |
 | Exit code | 0 |
 | Pages built | 56 |
-| Duration | 22 s |
+| Duration | 20 s |
 | `dist/` size | 25M |
 
 Notable build output:
 
-    05:30:47 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
+    05:30:46 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
 
 ### The website's own check: `scripts/verify.sh`
 
@@ -67,7 +67,7 @@ fails this job.
 | | |
 |---|---|
 | Summary | 0 FAIL · 0 WARN · 55 pages |
-| Duration | 324 s |
+| Duration | 344 s |
 
 -----
 
@@ -112,7 +112,7 @@ clean bill of health.
 | `CheckoutContent.Bksu_FmT.css` | 0 | 0 |
 | `HomeContent.CrvG-vZZ.css` | 0 | 0 |
 | `Layout.BdEvPqoF.css` | 4 | 0 |
-| `lib.CG2hbV0b.css` | 0 | 0 |
+| `lib.yfDSQ6GH.css` | 0 | 0 |
 | `LiveProduct.DeaDdhNn.css` | 1 | 0 |
 | `product-jsonld.B4JqW9l4.css` | 1 | 0 |
 | `SearchContent.Lp-Bfye0.css` | 0 | 0 |
