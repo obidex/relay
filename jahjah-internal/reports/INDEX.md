@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-03T05:52:14Z by `jahjah-ops`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-03T05:56:14Z by `jahjah-sql-live`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -19,7 +19,7 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 | `README.md` | 2026-08-31T21:04:58Z | jahjah-internal — machine reports |
 | `SCAN-gitleaks.md` | 2026-11-30T04:00:09Z | weekly gitleaks scan — ZERO secrets found in either repo history |
 | `SCAN-trivy.md` | 2026-11-30T03:00:22Z | weekly trivy scan — NO known vulnerabilities found |
-| `SQL-live.md` | 2026-11-29T03:19:13Z | nightly SQL suites vs LIVE — FAIL 2/134 |
+| `SQL-live.md` | 2026-12-03T05:56:14Z | nightly SQL suites vs LIVE — PASS 134/134 in 235s |
 
 ## Dated reports (newest first — pruned to the newest 10 by `jahjah-retention`)
 

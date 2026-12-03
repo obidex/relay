@@ -1,13 +1,13 @@
 # SQL suites against LIVE — nightly
 
-<!-- index: nightly SQL suites vs LIVE — FAIL 2/134 -->
+<!-- index: nightly SQL suites vs LIVE — PASS 134/134 in 235s -->
 
-**Generated (UTC):** 2026-11-29T03:15:15Z
-**Verdict:** **FAIL** — 2 of 134 suites did not pass: `permission_system_tests (line 694, P0001)` `seller_book_price_read_tests (line 87, P0001)` 
-**Suites from:** `obidex/jahjah-internal` `main` at `43948eb`
+**Generated (UTC):** 2026-12-03T05:52:15Z
+**Verdict:** **PASS** — all 134 suites passed against the live database.
+**Suites from:** `obidex/jahjah-internal` `main` at `a4b2c56`
 **Migrations:** in step — all 230 migrations on main are applied on live, and live has none main lacks (newest `20261128260000`)
 **Browser runs on the shared database:** none open
-**Ran for:** 234s
+**Ran for:** 235s
 
 This is the nightly run of the always-rollback SQL test suites against the **live** database, from
 the work engine. Pull-request CI runs the same suites in a throwaway database built from the
@@ -16,28 +16,28 @@ running** (or is switched off: `/opt/jahjah/SQL_LIVE_OFF`).
 
 | Suite | Result | Seconds |
 |---|---|---|
-| `activity_log_record_history_tests` | PASS | 0.8 |
-| `activity_log_tests` | PASS | 0.7 |
-| `arabic_cut_tests` | PASS | 0.7 |
-| `assembly_breakage_key_tests` | PASS | 1.0 |
-| `assembly_close_return_key_tests` | PASS | 0.6 |
+| `activity_log_record_history_tests` | PASS | 0.7 |
+| `activity_log_tests` | PASS | 0.6 |
+| `arabic_cut_tests` | PASS | 0.5 |
+| `assembly_breakage_key_tests` | PASS | 1.1 |
+| `assembly_close_return_key_tests` | PASS | 0.7 |
 | `assembly_costing_tests` | PASS | 2.1 |
 | `assembly_issue_more_parts_tests` | PASS | 1.4 |
 | `assembly_items_cost_tests` | PASS | 0.8 |
-| `assembly_location_read_tests` | PASS | 0.3 |
-| `assembly_making_price_atomic_tests` | PASS | 0.6 |
-| `assembly_schema_tests` | PASS | 1.1 |
-| `book_price_without_price_key_tests` | PASS | 1.9 |
+| `assembly_location_read_tests` | PASS | 0.4 |
+| `assembly_making_price_atomic_tests` | PASS | 0.8 |
+| `assembly_schema_tests` | PASS | 1.2 |
+| `book_price_without_price_key_tests` | PASS | 1.8 |
 | `business_settings_keys_tests` | PASS | 0.3 |
 | `cash_drawer_integrity_tests` | PASS | 1.9 |
 | `cash_rate_today_tests` | PASS | 0.3 |
-| `cash_refund_state_tests` | PASS | 1.2 |
-| `cash_sessions_cash_sale_cheques_tests` | PASS | 1.0 |
+| `cash_refund_state_tests` | PASS | 1.3 |
+| `cash_sessions_cash_sale_cheques_tests` | PASS | 1.1 |
 | `catalog_identity_tests` | PASS | 1.2 |
 | `catalog_supplier_tests` | PASS | 0.9 |
 | `confirm_sales_order_draft_tests` | PASS | 0.7 |
 | `credit_collections_returns_tests` | PASS | 1.2 |
-| `credit_gate_and_holds_tests` | PASS | 1.6 |
+| `credit_gate_and_holds_tests` | PASS | 1.7 |
 | `customer_price_tier_gate_tests` | PASS | 0.3 |
 | `d252_daily_syp_rate_tests` | PASS | 0.3 |
 | `damage_grade_history_tests` | PASS | 0.4 |
@@ -46,7 +46,7 @@ running** (or is switched off: `/opt/jahjah/SQL_LIVE_OFF`).
 | `dispatch_left_before_count_tests` | PASS | 0.8 |
 | `draft_save_rejudges_lines_tests` | PASS | 0.8 |
 | `fx_cut_tests` | PASS | 0.8 |
-| `imports_costs_tests` | PASS | 0.2 |
+| `imports_costs_tests` | PASS | 0.3 |
 | `imports_landed_cost_tests` | PASS | 0.4 |
 | `imports_milestones_tests` | PASS | 0.3 |
 | `imports_shipments_tests` | PASS | 0.3 |
@@ -62,75 +62,75 @@ running** (or is switched off: `/opt/jahjah/SQL_LIVE_OFF`).
 | `launch_import_split_and_twins_tests` | PASS | 0.4 |
 | `launch_import_tests` | PASS | 1.4 |
 | `low_stock_request_variants_tests` | PASS | 0.2 |
-| `maintenance_locations_tests` | PASS | 0.7 |
+| `maintenance_locations_tests` | PASS | 0.8 |
 | `member_roles_one_transaction_tests` | PASS | 0.3 |
 | `members_page_tests` | PASS | 0.3 |
 | `off_book_price_setting_key_tests` | PASS | 0.5 |
-| `opening_stock_reversal_tests` | PASS | 0.6 |
-| `operation_replays_tests` | PASS | 0.6 |
-| `payments_cheques_rules_tests` | PASS | 1.4 |
+| `opening_stock_reversal_tests` | PASS | 0.7 |
+| `operation_replays_tests` | PASS | 0.7 |
+| `payments_cheques_rules_tests` | PASS | 1.5 |
 | `payment_terms_fixed_tests` | PASS | 0.3 |
-| `payment_unapply_one_transaction_tests` | PASS | 0.4 |
+| `payment_unapply_one_transaction_tests` | PASS | 0.5 |
 | `permission_descriptions_tests` | PASS | 0.1 |
-| `permission_system_tests` | **FAIL** (psql exit 3; line 694, P0001) | 0.3 |
+| `permission_system_tests` | PASS | 0.3 |
 | `platform_access_fixes_tests` | PASS | 0.3 |
 | `platform_minor_fixes_tests` | PASS | 0.2 |
 | `po_add_payment_lock_tests` | PASS | 0.4 |
-| `po_gates_tests` | PASS | 0.5 |
-| `policy_permission_once_tests` | PASS | 0.2 |
+| `po_gates_tests` | PASS | 0.6 |
+| `policy_permission_once_tests` | PASS | 0.3 |
 | `po_payments_planned_rule_tests` | PASS | 0.4 |
-| `po_save_lines_by_id_tests` | PASS | 0.9 |
+| `po_save_lines_by_id_tests` | PASS | 1.0 |
 | `po_schedule_one_transaction_tests` | PASS | 0.4 |
 | `po_shipment_bridge_tests` | PASS | 0.3 |
 | `procurement_tests` | PASS | 0.5 |
 | `product_images_tests` | PASS | 0.2 |
-| `purchase_approvers_read_and_decide_tests` | PASS | 1.1 |
+| `purchase_approvers_read_and_decide_tests` | PASS | 1.2 |
 | `purchase_order_3b_tests` | PASS | 0.3 |
 | `purchase_order_payment_fail_closed_tests` | PASS | 0.3 |
 | `purchase_order_payments_tests` | PASS | 0.3 |
-| `purchase_order_payment_summaries_tests` | PASS | 0.8 |
+| `purchase_order_payment_summaries_tests` | PASS | 0.9 |
 | `purchase_order_variant_plan_tests` | PASS | 0.3 |
 | `receipt_applies_shown_orders_tests` | PASS | 0.8 |
 | `receipt_reversal_tests` | PASS | 0.5 |
-| `receipt_short_arrival_tests` | PASS | 0.5 |
-| `receivables_paging_tests` | PASS | 10.9 |
-| `receive_shipment_atomic_tests` | PASS | 0.6 |
+| `receipt_short_arrival_tests` | PASS | 0.6 |
+| `receivables_paging_tests` | PASS | 8.4 |
+| `receive_shipment_atomic_tests` | PASS | 0.5 |
 | `receiving_pieces_per_unit_tests` | PASS | 0.7 |
-| `receiving_po_open_quantity_tests` | PASS | 1.4 |
+| `receiving_po_open_quantity_tests` | PASS | 1.5 |
 | `receiving_reconciliation_tests` | PASS | 0.9 |
 | `receiving_verifier_fixes_tests` | PASS | 0.8 |
 | `record_member_names_tests` | PASS | 0.4 |
 | `reference_data_tests` | PASS | 0.3 |
-| `reports_tests` | PASS | 0.5 |
-| `resolve_sale_prices_tests` | PASS | 3.3 |
+| `reports_tests` | PASS | 0.6 |
+| `resolve_sale_prices_tests` | PASS | 3.4 |
 | `return_maintenance_tests` | PASS | 0.9 |
 | `return_refunds_tests` | PASS | 2.0 |
 | `role_keys_you_hold_tests` | PASS | 0.2 |
 | `sale_price_book_page_tests` | PASS | 0.4 |
-| `sale_price_ranges_discounts_tests` | PASS | 1.2 |
-| `sale_price_ranges_tables_tests` | PASS | 0.5 |
+| `sale_price_ranges_discounts_tests` | PASS | 1.1 |
+| `sale_price_ranges_tables_tests` | PASS | 0.4 |
 | `sale_price_resolver_hidden_tier_tests` | PASS | 0.8 |
 | `sales_credit_marks_trail_tests` | PASS | 0.9 |
 | `sales_dispatch_as_of_tests` | PASS | 0.4 |
 | `sales_dispatch_dock_pages_tests` | PASS | 0.4 |
 | `sales_dispatch_tests` | PASS | 0.7 |
-| `sales_invoice_aging_tests` | PASS | 1.0 |
-| `sales_order_sent_total_tests` | PASS | 0.4 |
+| `sales_invoice_aging_tests` | PASS | 1.1 |
+| `sales_order_sent_total_tests` | PASS | 0.5 |
 | `sales_orders_page_tests` | PASS | 0.6 |
-| `sales_orders_tests` | PASS | 0.7 |
+| `sales_orders_tests` | PASS | 0.8 |
 | `sales_order_totals_tests` | PASS | 0.4 |
-| `sales_payments_returns_tests` | PASS | 0.9 |
+| `sales_payments_returns_tests` | PASS | 1.0 |
 | `sales_retry_cancel_trail_tests` | PASS | 0.6 |
 | `sales_returnable_orders_page_tests` | PASS | 1.3 |
 | `sales_revisions_price_floor_tests` | PASS | 1.2 |
-| `sales_tests` | PASS | 0.5 |
-| `sealed_receipt_markers_tests` | PASS | 0.5 |
+| `sales_tests` | PASS | 0.4 |
+| `sealed_receipt_markers_tests` | PASS | 0.6 |
 | `security_sweep_hardening_tests` | PASS | 0.3 |
-| `security_sweep_s1_fixes_tests` | PASS | 0.1 |
-| `sell_damaged_decision_tests` | PASS | 0.8 |
+| `security_sweep_s1_fixes_tests` | PASS | 0.2 |
+| `sell_damaged_decision_tests` | PASS | 0.9 |
 | `sell_damaged_lines_tests` | PASS | 0.5 |
 | `sell_damaged_shelf_tests` | PASS | 0.5 |
-| `seller_book_price_read_tests` | **FAIL** (psql exit 3; line 87, P0001) | 0.1 |
+| `seller_book_price_read_tests` | PASS | 0.3 |
 | `sequence_access_tests` | PASS | 0.2 |
 | `service_role_provisioning_grants_tests` | PASS | 0.2 |
 | `shipment_document_path_tests` | PASS | 0.3 |
@@ -140,16 +140,16 @@ running** (or is switched off: `/opt/jahjah/SQL_LIVE_OFF`).
 | `stock_count_fixes_tests` | PASS | 0.5 |
 | `stock_count_tests` | PASS | 1.3 |
 | `stock_reversal_zero_basis_tests` | PASS | 0.6 |
-| `stock_set_aside_tests` | PASS | 0.4 |
-| `stock_zero_basis_tests` | PASS | 0.2 |
-| `supplier_bill_activity_trail_tests` | PASS | 0.6 |
-| `supplier_bills_tests` | PASS | 129.9 |
-| `supplier_iban_invoice_key_tests` | PASS | 0.6 |
-| `suppliers_crm_tests` | PASS | 0.9 |
-| `sweep_guards_tests` | PASS | 0.7 |
+| `stock_set_aside_tests` | PASS | 0.5 |
+| `stock_zero_basis_tests` | PASS | 0.3 |
+| `supplier_bill_activity_trail_tests` | PASS | 0.7 |
+| `supplier_bills_tests` | PASS | 127.4 |
+| `supplier_iban_invoice_key_tests` | PASS | 0.8 |
+| `suppliers_crm_tests` | PASS | 1.0 |
+| `sweep_guards_tests` | PASS | 0.8 |
 | `temp_password_db_block_tests` | PASS | 0.3 |
 | `temp_password_reissue_tests` | PASS | 0.3 |
-| `user_management_tests` | PASS | 0.3 |
+| `user_management_tests` | PASS | 0.4 |
 
 **Reading a FAIL.** A suite that passes in CI and fails here means live differs from what the
 repository builds, or something left rows behind in the shared database — a cancelled E2E run is the
