@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-04T03:19:18Z by `jahjah-sql-live`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-04T05:00:01Z by `jahjah-health`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -12,14 +12,14 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 | File | Updated (UTC) | What it is |
 |---|---|---|
 | `HEALTH-agents.md` | 2026-12-03T05:28:41Z | agents health — 7 repositories, 0 with a number GitHub would not give |
-| `HEALTH-daily.md` | 2026-12-03T05:00:23Z | daily health — NEEDS ATTENTION (3 item(s)) |
+| `HEALTH-daily.md` | 2026-12-04T05:00:01Z | daily health — NEEDS ATTENTION (1 item(s)) |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-dispatch.md` | 2026-09-17T10:24:06Z | proof-of-life for the website chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-docs.md` | 2026-09-22T20:37:08Z | proof-of-life for the website canon mirror — stale > ~70 min means the mirror is not running |
 | `README.md` | 2026-08-31T21:04:58Z | jahjah-internal — machine reports |
 | `SCAN-gitleaks.md` | 2026-11-30T04:00:09Z | weekly gitleaks scan — ZERO secrets found in either repo history |
 | `SCAN-trivy.md` | 2026-11-30T03:00:22Z | weekly trivy scan — NO known vulnerabilities found |
-| `SQL-live.md` | 2026-12-04T03:19:18Z | nightly SQL suites vs LIVE — PASS 138/138 in 240s |
+| `SQL-live.md` | 2026-12-04T03:19:22Z | nightly SQL suites vs LIVE — PASS 138/138 in 240s |
 
 ## Dated reports (newest first — pruned to the newest 10 by `jahjah-retention`)
 
