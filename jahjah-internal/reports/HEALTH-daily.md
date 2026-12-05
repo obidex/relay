@@ -2,7 +2,7 @@
 
 <!-- index: daily health — NEEDS ATTENTION (1 item(s)) -->
 
-**Generated (UTC):** 2026-12-04T05:00:01Z · **Verdict:** **NEEDS ATTENTION — 1 item(s)**
+**Generated (UTC):** 2026-12-05T05:00:14Z · **Verdict:** **NEEDS ATTENTION — 1 item(s)**
 
 Overwritten in place once a day. Git history is the archive — the previous days are in
 this file's commit log, not in extra files. **If the timestamp above is more than ~26 hours
@@ -10,7 +10,7 @@ old, the health job itself has stopped and nothing here can be trusted as curren
 
 ## Needs attention
 
-- disk is 93% full
+- `jahjah-sql-live` has 1 consecutive failure(s)
 
 ## The automation fleet
 
@@ -19,32 +19,32 @@ a timer can be `enabled` and still have no next elapse, in which case it never f
 
 | Job | Enabled | Last run | Result | Consecutive failures | Next run (UTC) | Last run said |
 |---|---|---|---|---|---|---|
-| `jahjah-agents` | enabled | 23h 31m ago | success | 0 / 3 | 2026-12-04 05:20 | ok: published HEALTH-agents.md — 7 repositories, 0 with a "?" |
-| `jahjah-backup` | enabled | 2h 59m ago | success | 0 / 3 | 2026-12-05 02:00 | ok: 8.6M in 7s, 184 tables, 7 kept, 1 rotated out |
-| `jahjah-cleanup` | enabled | 29m ago | success | 0 / 2 | 2026-12-04 05:30 | ok: 2.8 GB → 3.4 GB free on /, 0.6 GB freed; skipped: gha-cc-chores (running a job) gha- |
-| `jahjah-gh-app-token` | enabled | 19m ago | success | 0 / 3 | 2026-12-04 05:00 | — |
-| `jahjah-health` | enabled | running now | success | 0 / 3 | (running now) | ok: published HEALTH-daily.md — 3 attention item(s), 13 job(s) in the ledger |
-| `jahjah-retention` | enabled | 4d 22h ago | success | 0 / 3 | 2026-12-06 06:00 | ok: 2 folder(s), 0 pruned · branches: 1 deleted |
+| `jahjah-agents` | enabled | 23h 30m ago | success | 0 / 3 | 2026-12-05 05:20 | ok: published HEALTH-agents.md — 7 repositories, 0 with a "?" |
+| `jahjah-backup` | enabled | 3h 0m ago | success | 0 / 3 | 2026-12-06 02:00 | ok: 8.6M in 7s, 184 tables, 7 kept, 1 rotated out |
+| `jahjah-cleanup` | enabled | 29m ago | success | 0 / 2 | 2026-12-05 05:30 | ok: 5.9 GB → 6.6 GB free on /, 0.6 GB freed; skipped: gha-infra-chores (running a job) g |
+| `jahjah-gh-app-token` | enabled | 17m ago | success | 0 / 3 | 2026-12-05 05:02 | — |
+| `jahjah-health` | enabled | running now | success | 0 / 3 | (running now) | ok: published HEALTH-daily.md — 1 attention item(s), 13 job(s) in the ledger |
+| `jahjah-retention` | enabled | 5d 22h ago | success | 0 / 3 | 2026-12-06 06:00 | ok: 2 folder(s), 0 pruned · branches: 1 deleted |
 | `jahjah-runner-watchdog` | enabled | running now | success | 0 / 2 | (running now) | ok: no runner stalled |
-| `jahjah-scan-gitleaks` | enabled | 4d 0h ago | success | 0 / 3 | 2026-12-07 04:00 | ok: published SCAN-gitleaks.md — 0 hit(s) across 2678 commits |
-| `jahjah-scan-trivy` | enabled | 4d 1h ago | success | 0 / 3 | 2026-12-07 03:00 | ok: published SCAN-trivy.md — 1 targets, 0 critical, 0 high, 0 medium, 0 low |
-| `jahjah-sql-live` | enabled | 1h 40m ago | success | 0 / 3 | 2026-12-05 03:15 | ok: 138/138 suites passed against live in 240s at 9f14433 (migrations in step) |
-| `jahjah-web-backup-check` | enabled | 4d 1h ago | success | 0 / 3 | 2026-12-07 03:30 | ok: OK — sanity-production-20261130-023012.tar.gz (1h old): product=8 ok; brand=4 ok; ca |
-| `jahjah-web-backup` | enabled | 2h 29m ago | success | 0 / 3 | 2026-12-05 02:30 | ok: 8.9K in 3s, 24 documents, 7 kept, 1 rotated out |
-| `jahjah-web-truth` | enabled | 3d 23h ago | success | 0 / 3 | 2026-12-07 05:30 | ok: build **clean**, verify 0 FAIL · 0 WARN · 55 pages, 56 page(s), 3 live issue(s) |
+| `jahjah-scan-gitleaks` | enabled | 5d 1h ago | success | 0 / 3 | 2026-12-07 04:00 | ok: published SCAN-gitleaks.md — 0 hit(s) across 2678 commits |
+| `jahjah-scan-trivy` | enabled | 5d 1h ago | success | 0 / 3 | 2026-12-07 03:00 | ok: published SCAN-trivy.md — 1 targets, 0 critical, 0 high, 0 medium, 0 low |
+| `jahjah-sql-live` | enabled | 1h 41m ago | success | 1 / 3 | 2026-12-06 03:15 | FAILED: 1 of 141 suite(s) did not pass against live: shipment_documents_shipment_key_tests |
+| `jahjah-web-backup-check` | enabled | 5d 1h ago | success | 0 / 3 | 2026-12-07 03:30 | ok: OK — sanity-production-20261130-023012.tar.gz (1h old): product=8 ok; brand=4 ok; ca |
+| `jahjah-web-backup` | enabled | 2h 30m ago | success | 0 / 3 | 2026-12-06 02:30 | ok: 8.9K in 6s, 24 documents, 7 kept, 1 rotated out |
+| `jahjah-web-truth` | enabled | 4d 23h ago | success | 0 / 3 | 2026-12-07 05:30 | ok: build **clean**, verify 0 FAIL · 0 WARN · 55 pages, 56 page(s), 3 live issue(s) |
 
 A job disables its own timer when its consecutive failures reach the cap in its row
 (**3** unless the row says otherwise) and publishes `ALERT-<job>-disabled.md` next to this file.
 
 **Branch sweep:** 2026-11-29T06:00:14Z deleted 1 merged branch(es) on jahjah-internal.
 
-**Disk cleanup:** 2026-12-04 — 2.8 GB → 3.4 GB free on /, 0.6 GB freed; skipped: gha-cc-chores (running a job) gha-infra (running a job) gha-internal (running a job) gha-web-.
+**Disk cleanup:** 2026-12-05 — 5.9 GB → 6.6 GB free on /, 0.6 GB freed; skipped: gha-infra-chores (running a job) gha-infra (running a job) gha-web-chores (running a job) gha.
 
 ## Database backup
 
 | | |
 |---|---|
-| Newest dump | 2h 59m ago |
+| Newest dump | 3h 0m ago |
 | Size | 8.6M |
 | Tables in it | 184 |
 | Last dump took | 7s |
@@ -57,7 +57,7 @@ Dumps stay on the box in `/var/lib/jj-db/dumps` (mode 700) and are never publish
 
 | | |
 |---|---|
-| Newest export | 2h 29m ago |
+| Newest export | 2h 30m ago |
 | Size | 8.9K |
 | Documents in it | 24 |
 | Exports kept | 7 (7 nights) |
@@ -71,7 +71,7 @@ conditions fail is skipped rather than failed, so freshness is the only signal t
 | | |
 |---|---|
 | Verdict | **OK** |
-| Last checked | 4d 1h ago |
+| Last checked | 5d 1h ago |
 | Detail | sanity-production-20261130-023012.tar.gz (1h old): product=8 ok; brand=4 ok; category=11 ok; 0 image reference(s), all present; 0 image file(s) in the archive; 24 documents total |
 
 `jahjah-web-backup-check`, Mondays 03:30 UTC: it unpacks the newest archive and compares its
@@ -84,35 +84,36 @@ failed job, so it never appears in the fleet table — only here.
 
 | | |
 |---|---|
-| Disk `/` | 33G used of 38G (93%), 2.8G free |
-| Memory | 2431 MB used of 3819 MB (63%), 1388 MB available |
-| Swap | 1672 MB used of 4095 MB (40%) |
-| Load | 14.56, 13.17, 12.70 (over 2 cores) |
-| Uptime | 1 week, 3 hours, 54 minutes |
+| Disk `/` | 30G used of 38G (83%), 6.2G free |
+| Memory | 1314 MB used of 3819 MB (34%), 2505 MB available |
+| Swap | 867 MB used of 4095 MB (21%) |
+| Load | 4.28, 4.50, 5.63 (over 2 cores) |
+| Uptime | 1 week, 1 day, 3 hours, 55 minutes |
 
 ## SSH attack blocking (fail2ban — active)
 
 | Jail | Banned in last 24h | Currently banned | Banned ever |
 |---|---|---|---|
-| `sshd` | 23 | 0 | 63 |
+| `sshd` | 25 | 0 | 88 |
 
 Counts only. Addresses are deliberately not published.
 
 ## VPN peers (wg0 — up)
 
-9 peer(s) configured, 3 have never completed a handshake.
+10 peer(s) configured, 3 have never completed a handshake.
 
 | Peer | Last handshake |
 |---|---|
 | peer 1 | never |
-| peer 2 | 19h 30m ago |
-| peer 3 | 2d 10h ago |
+| peer 2 | 1d 19h ago |
+| peer 3 | 20h 59m ago |
 | peer 4 | never |
 | peer 5 | never |
-| peer 6 | 0m ago |
-| peer 7 | 15m ago |
-| peer 8 | 4d 17h ago |
-| peer 9 | 3m ago |
+| peer 6 | 5h 45m ago |
+| peer 7 | 5m ago |
+| peer 8 | 5d 17h ago |
+| peer 9 | 12h 25m ago |
+| peer 10 | 1m ago |
 
 Peers are numbered, not named. Keys and endpoint addresses are deliberately not published.
 
@@ -120,7 +121,7 @@ Peers are numbered, not named. Keys and endpoint addresses are deliberately not 
 
 | Container | State | Status |
 |---|---|---|
-| `portainer` | running | Up 6 days |
+| `portainer` | running | Up 7 days |
 
 ## Database credential
 
