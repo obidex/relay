@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-06T05:20:03Z by `jahjah-agents`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-06T06:00:14Z by `jahjah-retention`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -11,7 +11,7 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 
 | File | Updated (UTC) | What it is |
 |---|---|---|
-| `HEALTH-agents.md` | 2026-12-06T05:20:03Z | agents health — 7 repositories, 0 with a number GitHub would not give |
+| `HEALTH-agents.md` | 2026-12-06T05:28:38Z | agents health — 7 repositories, 0 with a number GitHub would not give |
 | `HEALTH-daily.md` | 2026-12-06T05:00:21Z | daily health — NEEDS ATTENTION (2 item(s)) |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-dispatch.md` | 2026-09-17T10:24:06Z | proof-of-life for the website chunk lane — stale > ~70 min means chunks are not being picked up |
