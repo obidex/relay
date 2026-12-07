@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-07T03:19:16Z by `jahjah-sql-live`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-07T04:00:00Z by `jahjah-scan-gitleaks`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -11,14 +11,14 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 
 | File | Updated (UTC) | What it is |
 |---|---|---|
-| `ALERT-sql-live-disabled.md` | 2026-12-07T03:19:16Z | ALERT — the sql-live job hit its failure cap and turned itself off |
+| `ALERT-sql-live-disabled.md` | 2026-12-07T03:19:23Z | ALERT — the sql-live job hit its failure cap and turned itself off |
 | `HEALTH-agents.md` | 2026-12-06T05:28:38Z | agents health — 7 repositories, 0 with a number GitHub would not give |
 | `HEALTH-daily.md` | 2026-12-06T05:00:21Z | daily health — NEEDS ATTENTION (2 item(s)) |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-dispatch.md` | 2026-09-17T10:24:06Z | proof-of-life for the website chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-docs.md` | 2026-09-22T20:37:08Z | proof-of-life for the website canon mirror — stale > ~70 min means the mirror is not running |
 | `README.md` | 2026-08-31T21:04:58Z | jahjah-internal — machine reports |
-| `SCAN-gitleaks.md` | 2026-11-30T04:00:09Z | weekly gitleaks scan — ZERO secrets found in either repo history |
+| `SCAN-gitleaks.md` | 2026-12-07T04:00:00Z | weekly gitleaks scan — ZERO secrets found in either repo history |
 | `SCAN-trivy.md` | 2026-12-07T03:00:19Z | weekly trivy scan — NO known vulnerabilities found |
 | `SQL-live.md` | 2026-12-07T03:19:18Z | nightly SQL suites vs LIVE — FAIL 3/158 |
 
