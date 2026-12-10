@@ -2,7 +2,7 @@
 
 <!-- index: weekly gitleaks scan — 1 HIT(S), see the alert -->
 
-**Generated (UTC):** 2026-12-09T23:13:59Z · **gitleaks 8.30.1** · **full history of 2 repositories**
+**Generated (UTC):** 2026-12-10T01:27:09Z · **gitleaks 8.30.1** · **full history of 2 repositories**
 
 Overwritten in place each week. Git history is the archive.
 
@@ -14,14 +14,14 @@ A secret appears to have been committed. **Treat every hit as live and compromis
 proven otherwise** — rotate the credential first, clean history second. A secret in git
 history is not removed by deleting it from the current files.
 
-See `ALERT-gitleaks-2026-12-09.md` next to this file.
+See `ALERT-gitleaks-2026-12-10.md` next to this file.
 
 ## By repository
 
 | Repository | Result | History read |
 |---|---|---|
-| jahjah-internal (ERP, private) | **1 HIT(S)** | 1456 commits, every branch, main `cf360bb` |
-| relay (public) | clean | 2301 commits |
+| jahjah-internal (ERP, private) | **1 HIT(S)** | 1462 commits, every branch, main `8f2b3f4` |
+| relay (public) | clean | 2304 commits |
 
 ## Findings
 
