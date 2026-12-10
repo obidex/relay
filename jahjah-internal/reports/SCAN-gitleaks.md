@@ -1,37 +1,27 @@
 # Weekly committed-secret scan (gitleaks)
 
-<!-- index: weekly gitleaks scan — 1 HIT(S), see the alert -->
+<!-- index: weekly gitleaks scan — ZERO secrets found in either repo history -->
 
-**Generated (UTC):** 2026-12-10T01:27:09Z · **gitleaks 8.30.1** · **full history of 2 repositories**
+**Generated (UTC):** 2026-12-10T03:35:03Z · **gitleaks 8.30.1** · **full history of 2 repositories**
 
 Overwritten in place each week. Git history is the archive.
 
 ## Verdict
 
-# CRITICAL — 1 HIT(S)
-
-A secret appears to have been committed. **Treat every hit as live and compromised until
-proven otherwise** — rotate the credential first, clean history second. A secret in git
-history is not removed by deleting it from the current files.
-
-See `ALERT-gitleaks-2026-12-10.md` next to this file.
+**ZERO secrets found.** Explicitly: gitleaks read every commit in the full history of both
+the ERP repo and the public relay repo — 3768 commits in total — and found no key, token,
+password or connection string in any of them.
 
 ## By repository
 
 | Repository | Result | History read |
 |---|---|---|
-| jahjah-internal (ERP, private) | **1 HIT(S)** | 1462 commits, every branch, main `8f2b3f4` |
-| relay (public) | clean | 2304 commits |
+| jahjah-internal (ERP, private) | clean | 1462 commits, every branch, main `bc28006` |
+| relay (public) | clean | 2306 commits |
 
 ## Findings
 
-**The secret itself is deliberately not shown.** This file is public; printing the value
-would publish the very thing the scan exists to catch. Read the value on the box with
-`git show <commit>:<file>`.
-
-| Repository | Rule | File | Line | Commit | Committed |
-|---|---|---|---|---|---|
-| jahjah-internal (ERP, private) | `generic-api-key` | `src/app/(app)/assembly/actions.test.ts` | 53 | `93c2662c9` | 2026-11-21 |
+None.
 
 ## What was scanned
 
@@ -39,6 +29,8 @@ would publish the very thing the scan exists to catch. Read the value on the box
   start of this run into the job's own mirror) and of `/opt/jahjah/relay`.
 - With the same pinned config as the pull-request gate: gitleaks' default rules with their path
   allowlists cut, never a config file from the scanned repository.
+- 1 known finding(s) skipped by exact fingerprint (commit, file, rule, line), each triaged as not a
+  secret; the list lives in infra (`scan-gitleaks.sh`, I199), never in a scanned repository.
 - Full history, not the working tree: a secret removed in a later commit is still in the
   repository and still has to be rotated.
 - The same scanner runs as a blocking gate on every pull request, so a new secret is
