@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-10T05:00:01Z by `jahjah-health`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-10T05:20:10Z by `jahjah-agents`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -13,8 +13,8 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 |---|---|---|
 | `ALERT-gitleaks-2026-12-09.md` | 2026-12-09T23:14:34Z | CRITICAL — gitleaks found 1 committed secret(s) on 2026-12-09 |
 | `ALERT-gitleaks-2026-12-10.md` | 2026-12-10T01:27:33Z | CRITICAL — gitleaks found 1 committed secret(s) on 2026-12-10 |
-| `HEALTH-agents.md` | 2026-12-09T05:30:01Z | agents health — 7 repositories, 0 with a number GitHub would not give |
-| `HEALTH-daily.md` | 2026-12-10T05:00:01Z | daily health — OK, all 13 automations alive |
+| `HEALTH-agents.md` | 2026-12-10T05:20:10Z | agents health — 7 repositories, 0 with a number GitHub would not give |
+| `HEALTH-daily.md` | 2026-12-10T05:00:08Z | daily health — OK, all 13 automations alive |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-dispatch.md` | 2026-09-17T10:24:06Z | proof-of-life for the website chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-docs.md` | 2026-09-22T20:37:08Z | proof-of-life for the website canon mirror — stale > ~70 min means the mirror is not running |
