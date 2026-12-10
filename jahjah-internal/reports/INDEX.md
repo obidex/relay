@@ -2,7 +2,7 @@
 
 <!-- index: machine-generated index of this folder; every publisher rebuilds it -->
 
-Generated 2026-12-10T01:27:09Z by `jahjah-scan-gitleaks`. **Rebuilt from disk on every publish** — read this instead
+Generated 2026-12-10T03:19:19Z by `jahjah-sql-live`. **Rebuilt from disk on every publish** — read this instead
 of listing the folder through the rate-limited GitHub contents API.
 
 Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-internal/reports/<name>`.
@@ -12,16 +12,16 @@ Raw file URLs are `https://raw.githubusercontent.com/obidex/relay/main/jahjah-in
 | File | Updated (UTC) | What it is |
 |---|---|---|
 | `ALERT-gitleaks-2026-12-09.md` | 2026-12-09T23:14:34Z | CRITICAL — gitleaks found 1 committed secret(s) on 2026-12-09 |
-| `ALERT-gitleaks-2026-12-10.md` | 2026-12-10T01:27:09Z | CRITICAL — gitleaks found 1 committed secret(s) on 2026-12-10 |
+| `ALERT-gitleaks-2026-12-10.md` | 2026-12-10T01:27:33Z | CRITICAL — gitleaks found 1 committed secret(s) on 2026-12-10 |
 | `HEALTH-agents.md` | 2026-12-09T05:30:01Z | agents health — 7 repositories, 0 with a number GitHub would not give |
 | `HEALTH-daily.md` | 2026-12-09T05:00:18Z | daily health — NEEDS ATTENTION (3 item(s)) |
 | `HEARTBEAT-erp-dispatch.md` | 2026-09-22T20:11:05Z | proof-of-life for the ERP chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-dispatch.md` | 2026-09-17T10:24:06Z | proof-of-life for the website chunk lane — stale > ~70 min means chunks are not being picked up |
 | `HEARTBEAT-web-docs.md` | 2026-09-22T20:37:08Z | proof-of-life for the website canon mirror — stale > ~70 min means the mirror is not running |
 | `README.md` | 2026-08-31T21:04:58Z | jahjah-internal — machine reports |
-| `SCAN-gitleaks.md` | 2026-12-10T01:27:09Z | weekly gitleaks scan — 1 HIT(S), see the alert |
+| `SCAN-gitleaks.md` | 2026-12-10T01:27:33Z | weekly gitleaks scan — 1 HIT(S), see the alert |
 | `SCAN-trivy.md` | 2026-12-07T03:00:19Z | weekly trivy scan — NO known vulnerabilities found |
-| `SQL-live.md` | 2026-12-10T00:34:13Z | nightly SQL suites vs LIVE — PASS 161/161 in 252s |
+| `SQL-live.md` | 2026-12-10T03:19:19Z | nightly SQL suites vs LIVE — PASS 162/162 in 256s |
 
 ## Dated reports (newest first — pruned to the newest 10 by `jahjah-retention`)
 
