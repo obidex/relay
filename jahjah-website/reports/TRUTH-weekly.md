@@ -5,7 +5,7 @@
 > **World-readable file. Commit subjects appear here — website strategist: confirm this is
 > acceptable or request hashes-only.**
 
-**Generated (UTC):** 2026-12-28T05:30:07Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
+**Generated (UTC):** 2026-12-31T10:34:05Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
 
 An outside reading of `obidex/jahjah-website`, taken without touching it. This job never
 pushes to that repo, never edits its files, never touches Vercel or Sanity, and never applies
@@ -20,30 +20,30 @@ The commit this run built: a fresh clone of `origin/master`, made this run and d
 
 | | |
 |---|---|
-| Commit | `6a137cf` — feat(db): service desk notes, holder, visit date and outcome (W730) (#1947) |
-| Committed | 2026-12-24T11:54:32+00:00 |
+| Commit | `70e77de` — Batch: #2349 #2353 #2355 (#2357) |
+| Committed | 2026-12-31T10:08:47+00:00 |
 | Branch | `master` |
 
 ### Last 10 commits
 
 | Hash | Subject |
 |---|---|
-| `6a137cf` | feat(db): service desk notes, holder, visit date and outcome (W730) (#1947) |
-| `5231433` | ci(rehearsal): the v4 store gets its own leg; run.sh checks run once and first (W936) (#2237) |
-| `5a8bdc5` | ci: let rehearsal alone take the owner's laptop runner (W922) (#2234) |
-| `912fd78` | Batch: bundle 6, #1868 #2040 #2059 + cards #2215 #2210 (#2230) |
-| `e4393fe` | feat(db): optional delivery pin on the order (W728) (#1940) |
-| `0dcdf41` | Batch: bundle 5, 31 PRs + cards #1892 #2009 #2206 (#2209) |
-| `fab7f7f` | chore(harness): update kit 0.101.0 to 0.105.0 (#2054) |
-| `4f59771` | Bundle 4: Admin Mode Edit fix (#2190) + 17 reviewed branches + #1851 (#2196) |
-| `909ea9d` | Batch: 20 green PRs + #2006 #2013 (#2186) |
-| `5390ff8` | Bundle: 20 store improvements + #2063 #2134 #2175 (#2178) |
+| `70e77de` | Batch: #2349 #2353 #2355 (#2357) |
+| `f2914ca` | A sign-in service outage shows "try again" instead of the sign-in door (#1993, item 5) (#2350) |
+| `8aa7e83` | ci: turn the up-to-date rule off (W961 step B) (#2345) |
+| `aba92b6` | The staff edit bar survives a sign-in service outage (#1993, item 1) (#2344) |
+| `1c29639` | ci: the sale rehearsal runs beside the checks, not after them (W953) (#2341) |
+| `63372dc` | Batch: bundle 17, delivery run sheet and safer Try again (#2342) |
+| `bf88736` | Category pages stay inside their size limit once goods are on sale (#2332) (#2338) |
+| `e517160` | Staff can enter their one-time setup code on the account page (#2331) (#2337) |
+| `0e9262e` | Batch: bundle 16, failed dealer-price reads, home page weight, authenticator reset (#2336) |
+| `568642f` | Arabic error page, and no sideways scroll on a 320px phone (#2314) (#2335) |
 
 -----
 
 ## 2. Clean build on Linux
 
-`npm ci && npm run build` in a **fresh clone** of `origin/master` at `6a137cf`, made this run and deleted next run.
+`npm ci && npm run build` in a **fresh clone** of `origin/master` at `70e77de`, made this run and deleted next run.
 The website is developed on Windows, so this is the check that a case-sensitive filesystem
 still resolves every import.
 
@@ -51,14 +51,14 @@ still resolves every import.
 |---|---|
 | Result | **clean** |
 | Exit code | 0 |
-| Pages built | 56 |
-| Duration | 22 s |
-| `dist/` size | 28M |
+| Pages built | 58 |
+| Duration | 24 s |
+| `dist/` size | 30M |
 
 Notable build output:
 
-    05:30:56 [WARN] [vite] [plugin rolldown:vite-resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/lib/jahjah-web-truth/work/clone/src/lib/orders.ts". See ht
-    05:31:02 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
+    10:34:59 [WARN] [vite] [plugin rolldown:vite-resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/lib/jahjah-web-truth/work/clone/src/lib/orders.ts". See ht
+    10:35:06 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
 
 ### The website's own check: `scripts/verify.sh`
 
@@ -67,8 +67,12 @@ fails this job.
 
 | | |
 |---|---|
-| Summary | 0 FAIL · 0 WARN · 55 pages |
-| Duration | 393 s |
+| Summary | **1 FAIL · 0 WARN · 57 pages** (exit 1) |
+| Duration | 836 s |
+
+FAIL lines (at most 20):
+
+    FAIL  public price in the product drawer regression — run: node --experimental-strip-types --test scripts/retail-drawer.test.mjs
 
 -----
 
@@ -78,8 +82,8 @@ Only what `scripts/verify.sh` (section 2) does not check. It checks JSON-LD on e
 and both home pages, `hreflang` and `og:image` on every content page, and the compiled RTL rules
 (none scope-injected), so those are not repeated here.
 
-Read from `dist/client/`, where this build put its pages (`verify.sh` reads the same place): **55 page(s)**
-(the Studio excluded) and **20 stylesheet(s)**. Counted with `grep -o | wc -l`, never `grep -c`,
+Read from `dist/client/`, where this build put its pages (`verify.sh` reads the same place): **57 page(s)**
+(the Studio excluded) and **17 stylesheet(s)**. Counted with `grep -o | wc -l`, never `grep -c`,
 which counts matching lines in minified HTML.
 
 ### Images
@@ -105,33 +109,30 @@ clean bill of health.
 
 | Stylesheet | `[dir=rtl]` (compiled form) | `[dir="rtl"]` (source form) |
 |---|---|---|
-| `AboutContent.JwBA_kIV.css` | 0 | 0 |
+| `AboutContent.lkId-fJS.css` | 0 | 0 |
 | `BasketV4.DCKSdI2F.css` | 0 | 0 |
-| `CheckoutV4.DIQQIght.css` | 0 | 0 |
-| `Layout.cZ-k7eab.css` | 4 | 0 |
-| `OrdersList.Co9GBygm.css` | 0 | 0 |
-| `PriceList.DSWgoeDg.css` | 0 | 0 |
-| `ProductCard.CtQnQo_O.css` | 0 | 0 |
-| `ProductsContent.SIhg3irK.css` | 0 | 0 |
-| `QuoteContent.B1ShggMk.css` | 0 | 0 |
-| `SearchContent.DGUY0yse.css` | 0 | 0 |
+| `CheckoutV4.CWV3q0IV.css` | 0 | 0 |
+| `Layout.LootRHeb.css` | 4 | 0 |
+| `OrdersList.D6lamqOM.css` | 0 | 0 |
+| `PriceList.BTqQsx7s.css` | 0 | 0 |
+| `ProductsContent.Ba5zUFjb.css` | 0 | 0 |
+| `QuoteContent.CqkT8wn5.css` | 0 | 0 |
+| `SearchContent.DB77cmNT.css` | 0 | 0 |
 | `ServiceContent.B96tXi3b.css` | 0 | 0 |
-| `StaffReadFailed.CuCGYgPO.css` | 0 | 0 |
-| `V4Home.qRjlsu1P.css` | 2 | 0 |
-| `_...all_.DnJnXoBy.css` | 0 | 0 |
-| `account.C-EcNq0o.css` | 0 | 0 |
-| `apply.DYzGh0Yy.css` | 0 | 0 |
-| `bundle.Q2bTSVni.css` | 0 | 0 |
-| `lib.CxSv6lwo.css` | 0 | 0 |
+| `StaffReadFailed.MGAFI5X3.css` | 0 | 0 |
+| `V4Home.COUiFhBo.css` | 2 | 0 |
+| `account.uyXx7HbT.css` | 0 | 0 |
+| `apply.BMkpFjwq.css` | 0 | 0 |
 | `product-jsonld.CD5zwYxP.css` | 0 | 0 |
-| `store4.CatJv4wH.css` | 0 | 0 |
+| `store4.BDsOGmnw.css` | 0 | 0 |
+| `styles-72626c77.DhD5dJSJ.css` | 0 | 0 |
 
 RTL selectors in compiled order — at equal specificity, source order decides the cascade:
 
-    Layout.cZ-k7eab.css: [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[lang=ar] h1,[lang=ar] h2,[lang=ar] h3,[lang=ar] h4
-    Layout.cZ-k7eab.css: [dir=rtl] .icon-flip-rtl
-    V4Home.qRjlsu1P.css: [dir=rtl] .v4b-slide:before
-    V4Home.qRjlsu1P.css: [dir=rtl] .v4b-seg.on i:after
+    Layout.LootRHeb.css: [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[lang=ar] h1,[lang=ar] h2,[lang=ar] h3,[lang=ar] h4
+    Layout.LootRHeb.css: [dir=rtl] .icon-flip-rtl
+    V4Home.COUiFhBo.css: [dir=rtl] .v4b-slide:before
+    V4Home.COUiFhBo.css: [dir=rtl] .v4b-seg.on i:after
 
 -----
 
@@ -161,7 +162,7 @@ RTL selectors in compiled order — at equal specificity, source order decides t
 | | |
 |---|---|
 | Homepage HTML size | 15 bytes |
-| Live `/products`: Sanity CDN image refs | 20 |
+| Live `/products`: Sanity CDN image refs | 0 |
 | Live `/products`: placeholder refs | 0 |
 
 **3 path(s) did not return the expected status.**
