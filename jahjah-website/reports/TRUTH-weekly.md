@@ -5,7 +5,7 @@
 > **World-readable file. Commit subjects appear here — website strategist: confirm this is
 > acceptable or request hashes-only.**
 
-**Generated (UTC):** 2026-12-31T10:34:05Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
+**Generated (UTC):** 2026-12-31T12:02:05Z · by `jahjah-web-truth` on the VPS work engine · **overwritten weekly**
 
 An outside reading of `obidex/jahjah-website`, taken without touching it. This job never
 pushes to that repo, never edits its files, never touches Vercel or Sanity, and never applies
@@ -20,14 +20,15 @@ The commit this run built: a fresh clone of `origin/master`, made this run and d
 
 | | |
 |---|---|
-| Commit | `70e77de` — Batch: #2349 #2353 #2355 (#2357) |
-| Committed | 2026-12-31T10:08:47+00:00 |
+| Commit | `bad8da3` — Batch: card #1931 card #2280 card #2327 (#2362) |
+| Committed | 2026-12-31T11:25:37+00:00 |
 | Branch | `master` |
 
 ### Last 10 commits
 
 | Hash | Subject |
 |---|---|
+| `bad8da3` | Batch: card #1931 card #2280 card #2327 (#2362) |
 | `70e77de` | Batch: #2349 #2353 #2355 (#2357) |
 | `f2914ca` | A sign-in service outage shows "try again" instead of the sign-in door (#1993, item 5) (#2350) |
 | `8aa7e83` | ci: turn the up-to-date rule off (W961 step B) (#2345) |
@@ -37,13 +38,12 @@ The commit this run built: a fresh clone of `origin/master`, made this run and d
 | `bf88736` | Category pages stay inside their size limit once goods are on sale (#2332) (#2338) |
 | `e517160` | Staff can enter their one-time setup code on the account page (#2331) (#2337) |
 | `0e9262e` | Batch: bundle 16, failed dealer-price reads, home page weight, authenticator reset (#2336) |
-| `568642f` | Arabic error page, and no sideways scroll on a 320px phone (#2314) (#2335) |
 
 -----
 
 ## 2. Clean build on Linux
 
-`npm ci && npm run build` in a **fresh clone** of `origin/master` at `70e77de`, made this run and deleted next run.
+`npm ci && npm run build` in a **fresh clone** of `origin/master` at `bad8da3`, made this run and deleted next run.
 The website is developed on Windows, so this is the check that a case-sensitive filesystem
 still resolves every import.
 
@@ -52,13 +52,13 @@ still resolves every import.
 | Result | **clean** |
 | Exit code | 0 |
 | Pages built | 58 |
-| Duration | 24 s |
+| Duration | 26 s |
 | `dist/` size | 30M |
 
 Notable build output:
 
-    10:34:59 [WARN] [vite] [plugin rolldown:vite-resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/lib/jahjah-web-truth/work/clone/src/lib/orders.ts". See ht
-    10:35:06 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
+    12:03:09 [WARN] [vite] [plugin rolldown:vite-resolve] Module "node:crypto" has been externalized for browser compatibility, imported by "/var/lib/jahjah-web-truth/work/clone/src/lib/orders.ts". See ht
+    12:03:17 [WARN] [vite] [plugin vite-plugin-sanity-studio-chunk-warning] Some chunks are larger than 500 kB after minification. Consider:
 
 ### The website's own check: `scripts/verify.sh`
 
@@ -67,8 +67,8 @@ fails this job.
 
 | | |
 |---|---|
-| Summary | **1 FAIL · 0 WARN · 57 pages** (exit 1) |
-| Duration | 836 s |
+| Summary | **FAILED — did not finish within 900 s** |
+| Duration | 900 s |
 
 FAIL lines (at most 20):
 
@@ -119,8 +119,8 @@ clean bill of health.
 | `QuoteContent.CqkT8wn5.css` | 0 | 0 |
 | `SearchContent.DB77cmNT.css` | 0 | 0 |
 | `ServiceContent.B96tXi3b.css` | 0 | 0 |
-| `StaffReadFailed.MGAFI5X3.css` | 0 | 0 |
-| `V4Home.COUiFhBo.css` | 2 | 0 |
+| `StaffReadFailed.C5Z1GaVd.css` | 0 | 0 |
+| `V4Home.CZHOZeyt.css` | 2 | 0 |
 | `account.uyXx7HbT.css` | 0 | 0 |
 | `apply.BMkpFjwq.css` | 0 | 0 |
 | `product-jsonld.CD5zwYxP.css` | 0 | 0 |
@@ -131,8 +131,8 @@ RTL selectors in compiled order — at equal specificity, source order decides t
 
     Layout.LootRHeb.css: [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[lang=ar] h1,[lang=ar] h2,[lang=ar] h3,[lang=ar] h4
     Layout.LootRHeb.css: [dir=rtl] .icon-flip-rtl
-    V4Home.COUiFhBo.css: [dir=rtl] .v4b-slide:before
-    V4Home.COUiFhBo.css: [dir=rtl] .v4b-seg.on i:after
+    V4Home.CZHOZeyt.css: [dir=rtl] .v4b-slide:before
+    V4Home.CZHOZeyt.css: [dir=rtl] .v4b-seg.on i:after
 
 -----
 
